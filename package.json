@@ -1,0 +1,25 @@
+{
+  "name": "palindrome",
+  "version": "0.1.0",
+  "description": "Palindrome detector",
+  "keywords": [
+    "palindrome",
+    "learn-enough",
+    "javascript"
+  ],
+  "homepage": "https://github.com/stagg54/stagg54-palindrome#readme",
+  "bugs": {
+    "url": "https://github.com/stagg54/stagg54-palindrome/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stagg54/stagg54-palindrome.git"
+  },
+  "license": "ISC",
+  "author": "Samuel Taggart",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  }
+}

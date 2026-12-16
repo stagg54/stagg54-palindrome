@@ -1,5 +1,7 @@
 #! /usr/bin/env node
 
+module.exports = Phrase;
+
 // Reverses String - uses Array.from() to account for emojis and multibyte chars
 String.prototype.reverse = function () {
   return Array.from(this).reverse().join("");
