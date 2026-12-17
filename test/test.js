@@ -27,6 +27,10 @@ describe("Phrase", function() {
       let punctuatedPalindrome = new Phrase("Madam, I'm Adam");
       assert.strictEqual(punctuatedPalindrome.letters(), "MadamImAdam");
     });
+    it("should return empty string if no letters", function() {
+      let noLetters = new Phrase("1234");
+      assert.strictEqual(noLetters.letters(), "")
+    })
   });
 });
 ;

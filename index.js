@@ -19,6 +19,6 @@ function Phrase(content) {
     return this.processedContent() === this.processedContent().reverse();
   };
   this.letters = function letters() {
-    return this.content.match(letterRegex).join("");
+    return (this.content.match(letterRegex) || []).join("");
   }
 }
