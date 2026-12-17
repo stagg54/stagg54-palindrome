@@ -10,8 +10,23 @@ describe("Phrase", function() {
       assert(!nonPalindrome.isPalindrome());
     });
     it("should return true for a palindrome", function(){
-      let palindrome = new Phrase("madam");
-      assert(palindrome.isPalindrome());
+      let simplePalindrome = new Phrase("madam");
+      assert(simplePalindrome.isPalindrome());
+    });
+    it("should return true for a mixed-case palindrome", function() {
+      let mixedCasePalindrome = new Phrase("Madam");
+      assert(mixedCasePalindrome.isPalindrome());
+    });
+    it("should return true for a palindrome with punctuation", function() {
+      let mixedCasePalindrome = new Phrase("Madam, I'm Adam");
+      assert(mixedCasePalindrome.isPalindrome());
+    });
+  });
+  describe("#letters", function() {
+    it("should return only letters", function() {
+      let punctuatedPalindrome = new Phrase("Madam, I'm Adam");
+      assert.strictEqual(punctuatedPalindrome.letters(), "MadamImAdam");
     });
   });
 });
+;

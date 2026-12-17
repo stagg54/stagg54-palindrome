@@ -11,9 +11,12 @@ String.prototype.reverse = function () {
 function Phrase(content) {
   this.content = content;
   this.processedContent = function processedContent() {
-    return this.content.toLowerCase();
+    return this.letters().toLowerCase().reverse();
   };
   this.isPalindrome = function isPalindrome() {
     return this.processedContent() === this.processedContent().reverse();
   };
+  this.letters = function letters() {
+    return Array.from(this.content).filter(n => !!n.match(/[a-zA-Z]/) ).join("");
+  }
 }
