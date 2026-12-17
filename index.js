@@ -2,6 +2,8 @@
 
 module.exports = Phrase;
 
+const letterRegex = /[a-z]/gi // i for case insensitive
+
 // Reverses String - uses Array.from() to account for emojis and multibyte chars
 String.prototype.reverse = function () {
   return Array.from(this).reverse().join("");
@@ -17,6 +19,6 @@ function Phrase(content) {
     return this.processedContent() === this.processedContent().reverse();
   };
   this.letters = function letters() {
-    return Array.from(this.content).filter(n => !!n.match(/[a-zA-Z]/) ).join("");
+    return this.content.match(letterRegex);
   }
 }
