@@ -25,6 +25,10 @@ describe("Phrase", function() {
       let emptystring = new Phrase("");
       assert(!emptystring.isPalindrome());
     });
+    it("should return false for a single character", function() {
+      let emptystring = new Phrase("a");
+      assert(!emptystring.isPalindrome());
+    });
   });
   describe("#letters", function() {
     it("should return only letters", function() {

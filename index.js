@@ -16,7 +16,7 @@ function Phrase(content) {
     return this.letters().toLowerCase().reverse();
   };
   this.isPalindrome = function isPalindrome() {
-    if (this.content) {
+    if (this.letters().length > 1 ) {
       return this.processedContent() === this.processedContent().reverse();
     } else {
       return false;
