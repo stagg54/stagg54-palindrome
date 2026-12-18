@@ -21,6 +21,10 @@ describe("Phrase", function() {
       let mixedCasePalindrome = new Phrase("Madam, I'm Adam");
       assert(mixedCasePalindrome.isPalindrome());
     });
+    it("should return false for an emtpy string", function() {
+      let emptystring = new Phrase("");
+      assert(!emptystring.isPalindrome());
+    });
   });
   describe("#letters", function() {
     it("should return only letters", function() {

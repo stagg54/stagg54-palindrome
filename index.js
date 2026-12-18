@@ -16,7 +16,11 @@ function Phrase(content) {
     return this.letters().toLowerCase().reverse();
   };
   this.isPalindrome = function isPalindrome() {
-    return this.processedContent() === this.processedContent().reverse();
+    if (this.content) {
+      return this.processedContent() === this.processedContent().reverse();
+    } else {
+      return false;
+    }
   };
   this.letters = function letters() {
     return (this.content.match(letterRegex) || []).join("");
