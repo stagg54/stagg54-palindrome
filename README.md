@@ -5,7 +5,7 @@ This is a sample NPM module created in [*Learn Enough JavaScript to Be Dangerous
 The module can be used as follows:
 
 ```
-$ npm install --global palindrome
+$ npm install stagg54-palindrome
 $ vim test.js
 let Phrase = require("stagg54-palindrome");
 let napoleonsLament = new Phrase("Able was I, ere I saw Elba.");
